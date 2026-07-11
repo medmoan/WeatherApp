@@ -38,7 +38,7 @@ A modern Android weather application built with **Kotlin** and **Jetpack Compose
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/WeatherApp.git
+git clone https://github.com/medmoan/WeatherApp.git
 ```
 
 2. Create a `local.properties` file and add:
